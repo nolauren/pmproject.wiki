@@ -1,21 +1,15 @@
-Decided to take notes directly in GitHub.
+### What is PM?
 
-
-# What is PM?
-
- 
 - Working with communities to create media (Len Kammerling, etc)
 - Teaching people to use equipment and make films (workshop)
 - Community members controlling the camera on their terms (resource) 
 - People going out and filming people them trying to capture the local (ethnographic/ folk)
 - all film?  Signal if we are just doing all film to start with or if we are extending to other media
 
-
 Appalshop (Grace)
 - Mountain Community Television
 - Digitize extra film/ outtakes
 - audio tracks/ wild tracks 
-
 
 Community Film Workshop of Chicago
 - films
@@ -35,10 +29,7 @@ Dartmouth - Media Ecology Project - Open-linked data, W3c standards
 - Primary interested in linked data. Discoverable from there. 
 - Partnering with AMIA and SCMS 
 
-
-
 Who is audiences?
- 
 
 Otisville/ Middletown Girls Club - Incarcerated youth in NY. 
 
@@ -49,7 +40,6 @@ Community Film Workshop of Chicago  - Connected to media industry. Producing pro
 
 Alaska Yupik   - Well connected today and very wired. Family and community history on film. Collaborative community filmaking process. Dispersed authority. 
 
-
 How do we get people to these existing archives and evoke some kind of participation with the archive?
 Trying to identify perhaps local communities/ academic departments.  Curricula that connect people to the archive and prompt response. Ex. Higher ed/ classrooms/ community centers
 
@@ -58,13 +48,11 @@ What kind of research do people want to do once they see an interface?
 
 Ex. Local issues addressed/shaped by access to materials. ie. material around coal
 
-
-
-1. Curriculum/ University
-2. Local Community/ Community in the archive
+- Curriculum/ University
+- Local Community/ Community in the archive
 - Apppalshop
-3. Media Historians/ scholars/ researchs
-4. Questions about media 
+- Media Historians/ scholars/ researchs
+- Questions about media 
 
 Who will look at them across the archive? In juxtaposition? 
 questions of media, authority, and power... ideas of circulation of info/ democracy
@@ -73,7 +61,6 @@ questions of media, authority, and power... ideas of circulation of info/ democr
 ... issue of circulation as core 
 ... very different histories behind each of these communities... and then this thing that gives their answer to how to navigate their history, produce community, 
 Who will look at them by each archive?
-
 
 Barriers to participation / tell stories
 - technological
