@@ -1,1 +1,94 @@
 Decided to take notes directly in GitHub.
+
+
+# What is PM?
+
+ 
+- Working with communities to create media (Len Kammerling, etc)
+- Teaching people to use equipment and make films (workshop)
+- Community members controlling the camera on their terms (resource) 
+- People going out and filming people them trying to capture the local (ethnographic/ folk)
+- all film?  Signal if we are just doing all film to start with or if we are extending to other media
+
+
+Appalshop (Grace)
+- Mountain Community Television
+- Digitize extra film/ outtakes
+- audio tracks/ wild tracks 
+
+
+Community Film Workshop of Chicago
+- films
+- photographs of the workshop
+- Margaret Caples -> interview 
+
+Young Filmmakers Foundation
+- NYPL send films 
+- Suzan Seig films
+
+Captioning and transcription of the films. 
+
+Parallels between DH and this project. We don't want to take this stuff from you. We want to work with you to produce this kind of thing yourself. Build archive at the community level. Ethically as a way to do it.  Ex. Work with people in Chicago to help them sustain the project.  Modularity - Sliding array of things people can do.  Take into account the position each group is in and develop different ways to engage and levels of support.  Feminist approaches to archives - stewardship, authority, co-creation. Developing co-creation and workshops develop them themselves.  Is there a community media operation now that would like to partner? Ex. Partnership with students from NYU Moving Image Preservation program.  Create such a program at UVa and URichmond. Reach out to Molly at UR about this kind of program.  Also look to models like Home Movie Day. 
+
+Dartmouth - Media Ecology Project - Open-linked data, W3c standards 
+- Taxonomy vs folksonomies .. as open research question
+- Primary interested in linked data. Discoverable from there. 
+- Partnering with AMIA and SCMS 
+
+
+
+Who is audiences?
+ 
+
+Otisville/ Middletown Girls Club - Incarcerated youth in NY. 
+
+Appalshop/ Mountain Community Television - Family and community history on film. 
+New York City/ Film Clubs/ YFF
+
+Community Film Workshop of Chicago  - Connected to media industry. Producing prominent set of media makers.  Have early training films. 
+
+Alaska Yupik   - Well connected today and very wired. Family and community history on film. Collaborative community filmaking process. Dispersed authority. 
+
+
+How do we get people to these existing archives and evoke some kind of participation with the archive?
+Trying to identify perhaps local communities/ academic departments.  Curricula that connect people to the archive and prompt response. Ex. Higher ed/ classrooms/ community centers
+
+What are the questions want to ask of the material already? What kind of research questions do people want to answer?
+What kind of research do people want to do once they see an interface? 
+
+Ex. Local issues addressed/shaped by access to materials. ie. material around coal
+
+
+
+1. Curriculum/ University
+2. Local Community/ Community in the archive
+- Apppalshop
+3. Media Historians/ scholars/ researchs
+4. Questions about media 
+
+Who will look at them across the archive? In juxtaposition? 
+questions of media, authority, and power... ideas of circulation of info/ democracy
+... grappling with same issues in a different ecology/ context... working through and being stumped by them
+... how do we represent ourselves to the world and take back that power of creating the image they create?
+... issue of circulation as core 
+... very different histories behind each of these communities... and then this thing that gives their answer to how to navigate their history, produce community, 
+Who will look at them by each archive?
+
+
+Barriers to participation / tell stories
+- technological
+- translation of culture 
+- different methodologies for different communities ... spectrum of sharing, not just unfettered sharing. It could be very important to be intentional about sharing. Ex. Certain communities want to share with a more specific one. Think of strategies to that more thoughtfully. Find room between radical transparency and not sharing. 
+
+Inform about current participatory media. 
+Inform local issues. Lodging new materials that circulate within local community.  
+With LOD, can make it findable.
+
+Attach terms to the content in a way that opens up new access, narratives, stories. 
+
+
+Credits as important to capture and document. 
+
+
+
+
