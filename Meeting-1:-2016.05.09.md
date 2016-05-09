@@ -84,10 +84,15 @@ Inform about current participatory media.
 Inform local issues. Lodging new materials that circulate within local community.  
 With LOD, can make it findable.
 
-Attach terms to the content in a way that opens up new access, narratives, stories. 
-
-
 Credits as important to capture and document. 
+Attach terms to the content in a way that opens up new access, narratives, stories.
+Metadata - crowdsourced... allows people to add metadata.  
+
+Interfaces - either specialized for specific research or open and accessible to everyone.
+Visual Interface Design for Digital Cultural Heritage - Rucker, Sinclair
+Instead of privileging of a search, instead create a browse interface. Expose all the affordances. See all that is there and then drill down. Book has great prototypes. Rich browsing with feminist design. 
+
+
 
 
 
