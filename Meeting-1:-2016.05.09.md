@@ -138,5 +138,4 @@ Recently added material. Call to action with a clear easy to access prompt to pa
 - bibliography
 - links to other archives and resources
 - highlight our scholarly argument; framing the project; links to internal documentation; break by PH, DH, media studies, history, documentary
-- 
 
