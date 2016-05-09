@@ -16,6 +16,7 @@ THINGS to ask David Weinstein? (GH)
 
 
 
+
 July 18-23:  NYC Meeting  (LT Email, best if on 22 and 23)
 * Mona Jimenez: moving image archive NYU
 * Dan Striebel: orphan film archives
@@ -51,3 +52,6 @@ March 22-26, 2017 SCMS: try meet with in Chicago (LT - Check if MEP/ Tepperman w
 May 1: Final Design Documents and new NEH Grant
 
 June/July 2017: DH2017 Montreal
+
+
+
