@@ -37,13 +37,17 @@ Nov 9-12: AMIA (Check on application)
 * Incubator Session. Open session of 60 minutes, consisting of two presentations of ten minutes each that describe project, research, or collaboration initiatives in their developing or formative stages, and including at least forty minutes for audience feedback and discussion.
 
 
-Feb 23 and 24: Cville Meeting
+Feb 23 and 24, 2017: Cville Meeting
 * Thursday afternoon and Friday through afternoon
 * Meeting space: white boards, projectors? 20 people
 * Electronic classroom in Alderman? In scholars lab, nice. Ask Allison Booth
 * Third meeting will happen in Cville more informally with core team?
 
 
-March 22-26 SCMS: try meet with in Chicago (LT - Check if MEP/ Tepperman want to do a panel/workshop)
+March 22-26, 2017 SCMS: try meet with in Chicago (LT - Check if MEP/ Tepperman want to do a panel/workshop)
 * Charles Tepperman
 * Media Ecology Project people: panel together?
+
+May 1: Final Design Documents and new NEH Grant
+
+June/July 2017: DH2017 Montreal
