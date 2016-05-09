@@ -114,3 +114,29 @@ Idea: Focus on design for community members / makers from today and from the pas
 Presentist: interviewing filmmakers / participants, ask about the process. Film and reply w/ comments and images, sound, film. "Call + response". Will need to be curated; worthwhile doing but requires a lot of work. Perhaps off-load to specific communities that already exist (twitter, facebook, internet archive) and link to it? Programmed / events / workshops with guidelines.
 
 Front page: gallery of concepts. Archive, documentation. Listening, witnessing, documenting. Storytelling. Remembrance and memory. Participate! All together? By place/community. Possible tension to be aware of: how do we privilege inter versus intra community links.
+
+### Example users
+
+#### Appalshop community member 
+
+Wants to find the appalshop collection. Figure out scope of the collection: how many videos are there? Find videos by local geography town/locaility. Contribute new/additional information: geographic, people depicted or involved, stories, local taxonomy and metadata. Watch videos and share with friends and family. 
+
+Geography and naming. Area specific maps? Deep mapping. 
+
+Adding historical context and scaffolding. Newspapers, related material, 
+
+Recently added material. Call to action with a clear easy to access prompt to participate. 
+
+#### Researcher 
+
+- breadth versus depth issue.
+- database of all the films; browse by a number of facets. 
+- explanation of the curatorial process
+- rights management, both general and specific. social media versus publish and digital collections re-use.
+- representative films / overview of the collections
+- provide through lines: authoritative, agency, collaboration
+- bibliography
+- links to other archives and resources
+- highlight our scholarly argument; framing the project; links to internal documentation; break by PH, DH, media studies, history, documentary
+- 
+
