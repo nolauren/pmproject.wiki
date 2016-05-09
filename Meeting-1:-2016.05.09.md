@@ -92,6 +92,28 @@ Interfaces - either specialized for specific research or open and accessible to 
 Visual Interface Design for Digital Cultural Heritage - Rucker, Sinclair
 Instead of privileging of a search, instead create a browse interface. Expose all the affordances. See all that is there and then drill down. Book has great prototypes. Rich browsing with feminist design. 
 
+## Audiences
+* contemporary organizers
+* contemporary participatory makers
+* film historians
+* media scholars
+* historians
+* anthropologists
+* ethnic studies
+* urban studies
+* community members today
+* community members in the 60s and 70s
+* participatory media makers 60s and 70s
+* DH community
+* PH community
+* GLAM
+* Archival footage users: filmmakers, archivests, TV, media
+* K-12 education and teachers
+* public policy: coal, climate change, health
+* general "public"
+
+Allow users to search across different aspects such as geography and demographics (gender, age, race). Organize by technology (type of film, cameras), as well as time.
+
 
 
 
