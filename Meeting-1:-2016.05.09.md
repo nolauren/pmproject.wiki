@@ -116,6 +116,12 @@ Allow users to search across different aspects such as geography and demographic
 
 Analyze colors, and tones in B&W. Split out by scenes and create "generous" interfaces on top of it.
 
-Video annotation: scene, color/light, transcripts, feature tagging, generous interfaces by set and by film.
+Video annotation: scene, color/light, transcripts, feature tagging, generous interfaces by set and by film. Different stylistic approaches; how to describe these? Visual stylometry.
+
+Vocabulary: controlled vocab for video/film?
 
 See: [http://histography.io/](http://histography.io/) and [http://gravitron.com.au/tate/tate.html](http://gravitron.com.au/tate/tate.html)
+
+Idea: Focus on design for community members / makers from today and from the past. Academic ideas will be embedded in the larger design and the DH/PH in the interface. Public will come along with a nice interface. Larger academic questions can be framed with external documents.
+
+Presentist: interviewing filmmakers / participants, ask about the process.
