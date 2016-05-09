@@ -138,4 +138,187 @@ Recently added material. Call to action with a clear easy to access prompt to pa
 - bibliography
 - links to other archives and resources
 - highlight our scholarly argument; framing the project; links to internal documentation; break by PH, DH, media studies, history, documentary
+- Call and response method:
+- Ways for people to submit items for bibliography, archives and resources, partnerships, lesson plans and curriculum
+- facilitate work with local workshop
+
+- Way for people to add Analytics, health analysis, demographics, info about local site and new local data, supplemental content—like demographics
+- Way access local community user provided data, materials (like family tree, etc)
+- Visual moving image training set—way for us to collect info for deep seeing while user has fun
+
+Also work for local community user
+
+#### Where would they use or encounter PM? How would they/ we circulate PM and what pieces?
+
+Where will people find out about PM:
+
+- Filmmaking communities
+- Local historical societies
+- Organizations themselves if still exist
+
+Through social media
+
+Conferences
+
+Academic prof. associations
+
+NEH promo channels
+
+Through listservs, newsletters, websites, print materials
+
+Oral history networks
+
+Cultural heritages centers
+
+Local libraries, radio
+
+Through all above plus radio
+
+parallel publishing (internet archive, flicker etc)-link with wikipedia
+
+GLAM methods
+
+Local schools
+
+Public programs
+
+Ex. Local exhibition
+
+Cross-promote with related projects, featured project (ex. Zooniverse), own institutions
+
+Question of when/how to start publicizing
+
+Stages of building, grant getting, etc
+
+Could build event around soft or hard launch
+
+Grab SM, sharable media:
+
+Frame what we mean by participatory
+
+Instagram, twitter, FB, pinterst, tumblr
+
+Digital Participation: What kinds of engagement? What actions will users engage in? How
+
+do we incentivize and sustain participation?
+
+What are many reasons people participate? What are their rewards for participating?
+
+Document story: family, local history
+
+Does participate mean encouraging people to participate broadly: i.e. making their own
+
+media and then sharing news of it with us?
+
+versus participate meaning meaning more specifically engaging with our site?
+
+Push and pull meaning connecting across past/present divide
+
+Ex. Working with Appalshop connect with contemporary project
+
+Could we offer set of frameworks, connect to workshops that would encourage,
+
+could we create public humanities programming around place-based versions of
+
+is there a way to teach people to think about making media in thoughtful,
+
+enable, training people to do this stuff, to work with the media of the day (as
+
+film was in one moment)
+
+participatory media making today, stuff could be made today with so much
+
+more meta data
+
+meaningful way, how circulate and archive it?
+
+Grounding in local as theme
+
+Ways to make tasks like tagging into fun, participatory practice
+
+Thinking about multiple sites of engagement
+
+Sharing content out with other people is another form of participation
+
+Can we track and encourage that kind of use
+
+Encouraging decentralized, participation rich experience/ project
+
+Building in ways for us to encourage, enable reporting of people’s sharing activities
+
+Structure site in way would optimize people being able to share materials
+
+How do we archive, keep track of conversations about PM happening on social media?
+
+Creating a to do list for project?
+
+Content: What additional content/ materials need to be created and/or collected?
+
+Timeline:
+
+Be ready to apply for NEH grant with draft May 1, 2017
+
+Design documents
+
+Clearer idea of public audience
+
+Better articulate project evaluation and testing
+
+[exact product we need by end of grant time—see website]
+
+need to get info to Jeremy about information, type of content will need on a community
+
+group page
+
+THINGS to ask David Weinstein?
+
+We split our first meeting into 2
+
+Can we meet with some of our people in NYC instead of bringing them to UVA,
+
+because Lauren and Taylor are moving to Richmond
+
+We are going to NYC because we need to go to the sites we are going to work with
+
+and thus could meet with people here
+
+One meeting:
+
+Mona jimenez: moving image archive NYU
+
+Dan Striebel: orphan film archives
+
+Ben Vershbow: head of NYPL labs
+
+Second meeting: hour outside NYC
+
+Deedee Halleck-Otisville stuff
+
+Third meeting:
+
+Roger Larsen
+
+Michael Jacobson
+
+Luis Valey
+
+Content production in second 2 meetings? Interview these people for inclusion on site?
+
+Second meeting in Cville: Feb 23 and 24
+
+Thursday afternoon and Friday through afternoon
+
+Meeting space: white boards, projectors? 20 people
+
+Electronic classroom in Alderman? In scholars lab, nice
+
+Ask Allison Booth
+
+Third meeting will happen in Cville more informally with core team?
+
+March SCMS March 22-26 SCMS: try meet with in Chicago
+
+Charles Tepperman
+
+Media Ecology Project people: panel together?
 
