@@ -124,4 +124,4 @@ See: [http://histography.io/](http://histography.io/) and [http://gravitron.com.
 
 Idea: Focus on design for community members / makers from today and from the past. Academic ideas will be embedded in the larger design and the DH/PH in the interface. Public will come along with a nice interface. Larger academic questions can be framed with external documents.
 
-Presentist: interviewing filmmakers / participants, ask about the process.
+Presentist: interviewing filmmakers / participants, ask about the process. Film and reply w/ comments and images, sound, film. "Call + response" 
