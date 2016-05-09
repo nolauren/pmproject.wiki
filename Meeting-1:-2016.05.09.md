@@ -114,8 +114,7 @@ Instead of privileging of a search, instead create a browse interface. Expose al
 
 Allow users to search across different aspects such as geography and demographics (gender, age, race). Organize by technology (type of film, cameras), as well as time.
 
+Analyze colors, and tones in B&W. Split out by scenes and create "generous" interfaces on top of it.
 
-
-
-
+Video annotation: scene, color/light, transcripts, feature tagging, generous interfaces by set and by film.
 
