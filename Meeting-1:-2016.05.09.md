@@ -120,8 +120,8 @@ Front page: gallery of concepts. Archive, documentation. Listening, witnessing, 
 
 ### Example users
 
-![](http://www.participatorymediaproject.org/img/2015052015_pm7.JPG)
-![](http://www.participatorymediaproject.org/img/2015052015_pm6.JPG)
+![](http://www.participatorymediaproject.org/img/2015052015_pm7.JPG | width=100)
+![](http://www.participatorymediaproject.org/img/2015052015_pm6.JPG =250x250 )
 
 #### Appalshop community member 
 
