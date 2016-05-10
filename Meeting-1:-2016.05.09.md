@@ -29,6 +29,8 @@ Dartmouth - Media Ecology Project - Open-linked data, W3c standards
 - Primary interested in linked data. Discoverable from there. 
 - Partnering with AMIA and SCMS 
 
+![](http://www.participatorymediaproject.org/img/2015052015_pm10.JPG)
+
 Who is audiences?
 
 Otisville/ Middletown Girls Club - Incarcerated youth in NY. 
