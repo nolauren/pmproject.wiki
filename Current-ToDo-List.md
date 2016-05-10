@@ -1,6 +1,9 @@
 
 
-Timeline:
+
+
+
+# Timeline:
 
 * Be ready to apply for NEH grant with draft May 1, 2017
 * Design documents
@@ -8,11 +11,6 @@ Timeline:
 * Better articulate project evaluation and testing
 * [exact product we need by end of grant time—see website]
 * need to get info to Jeremy about information, type of content will need on a community group page
-
-THINGS to ask David Weinstein? (GH) 
-* We split our first meeting into 2
-* Can we meet with some of our people in NYC instead of bringing them to UVA, because Lauren and Taylor are moving to Richmond
-* We are going to NYC because we need to go to the sites we are going to work with and thus could meet with people here
 
 
 
@@ -52,6 +50,27 @@ March 22-26, 2017 SCMS: try meet with in Chicago (LT - Check if MEP/ Tepperman w
 May 1: Final Design Documents and new NEH Grant
 
 June/July 2017: DH2017 Montreal
+
+
+# THINGS 
+
+## Friday, May 13
+* Email David Weinstein (GH)  - We split our first meeting into 2. Can we meet with some of our people in NYC instead of bringing them to UVA, because Lauren and Taylor are moving to Richmond. We are going to NYC because we need to go to the sites we are going to work with and thus could meet with people here
+* Email participants for NYC, Appalshop, Chicago, and Cville Meeting (LT)
+* Submit Incubator Session for AMIA (See GitHub Wiki Document)
+
+
+## June 10
+* All films for digitization for NYC sent to Labs (LT)
+Super 8 Kids (YFF) -> Sent to Lab (Metropolis - NYC)
+
+##July 1
+* Determine structure for database  
+
+## August 1
+* All films for digitization for Chicago sent to Labs (LT).
+Check with Margaret Caples.
+
 
 
 
