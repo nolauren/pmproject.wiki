@@ -30,8 +30,7 @@ Dartmouth - Media Ecology Project - Open-linked data, W3c standards
 - Partnering with AMIA and SCMS 
 
 ![](http://www.participatorymediaproject.org/img/2015052015_pm10.JPG)
-![](http://www.participatorymediaproject.org/img/2015052015_pm9.JPG)
-![](http://www.participatorymediaproject.org/img/2015052015_pm8.JPG)
+
 
 Who is audiences?
 
@@ -121,6 +120,9 @@ Front page: gallery of concepts. Archive, documentation. Listening, witnessing, 
 
 ### Example users
 
+![](http://www.participatorymediaproject.org/img/2015052015_pm7.JPG)
+![](http://www.participatorymediaproject.org/img/2015052015_pm6.JPG)
+
 #### Appalshop community member 
 
 * Wants to find the appalshop collection.
@@ -152,6 +154,8 @@ Front page: gallery of concepts. Archive, documentation. Listening, witnessing, 
 Also work for local community user
 
 #### Where would they use or encounter PM? How would they/ we circulate PM and what pieces?
+
+![](http://www.participatorymediaproject.org/img/2015052015_pm2.JPG)
 
 Where will people find out about PM:
 
