@@ -30,6 +30,8 @@ Dartmouth - Media Ecology Project - Open-linked data, W3c standards
 - Partnering with AMIA and SCMS 
 
 ![](http://www.participatorymediaproject.org/img/2015052015_pm10.JPG)
+![](http://www.participatorymediaproject.org/img/2015052015_pm9.JPG)
+![](http://www.participatorymediaproject.org/img/2015052015_pm8.JPG)
 
 Who is audiences?
 
