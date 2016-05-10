@@ -15,7 +15,7 @@
 
 
 
-July 18-23:  NYC Meeting  (LT Email, best if on 22 and 23)
+## July 18-23:  NYC Meeting  (LT Email, best if on 22 and 23)
 * Mona Jimenez: moving image archive NYU
 * Dan Striebel: orphan film archives
 * Ben Vershbow: head of NYPL labs
@@ -28,28 +28,28 @@ Third meeting:
 
 Content production in second 2 meetings? Interview these people for inclusion on site?
 
-August 3-5: CFWC in Chicago (LT and TA schedule)
+## August 3-5: CFWC in Chicago (LT and TA schedule)
 
-Sept 15-17, 22-24: Appalshop (LT schedule)
+## Sept 15-17, 22-24: Appalshop (LT schedule)
 
-Nov 9-12: AMIA (Check on application)
+## Nov 9-12: AMIA (Check on application)
 * Incubator Session. Open session of 60 minutes, consisting of two presentations of ten minutes each that describe project, research, or collaboration initiatives in their developing or formative stages, and including at least forty minutes for audience feedback and discussion.
 
 
-Feb 23 and 24, 2017: Cville Meeting
+## Feb 23 and 24, 2017: Cville Meeting
 * Thursday afternoon and Friday through afternoon
 * Meeting space: white boards, projectors? 20 people
 * Electronic classroom in Alderman? In scholars lab, nice. Ask Allison Booth
 * Third meeting will happen in Cville more informally with core team?
 
 
-March 22-26, 2017 SCMS: try meet with in Chicago (LT - Check if MEP/ Tepperman want to do a panel/workshop)
+## March 22-26, 2017 SCMS: try meet with in Chicago (LT - Check if MEP/ Tepperman want to do a panel/workshop)
 * Charles Tepperman
 * Media Ecology Project people: panel together?
 
-May 1: Final Design Documents and new NEH Grant
+## May 1: Final Design Documents and new NEH Grant
 
-June/July 2017: DH2017 Montreal
+## June/July 2017: DH2017 Montreal
 
 
 # THINGS 
@@ -70,7 +70,6 @@ Super 8 Kids (YFF) -> Sent to Lab (Metropolis - NYC)
 ## August 1
 * All films for digitization for Chicago sent to Labs (LT).
 Check with Margaret Caples.
-
 
 
 
