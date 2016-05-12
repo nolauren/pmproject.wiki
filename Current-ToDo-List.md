@@ -83,8 +83,8 @@ for Taylor to work from
 ##December/ January 
 *Work on design documents, build any prototypes 
 * Get ready for big cville meeting  (this will continue into early Feb.)
-1. Book room for meeting
-2. Confirm hotel rooms, travel plans, local arrangements etc
+   Book room for meeting
+   Confirm hotel rooms, travel plans, local arrangements etc
 
 ## February 1
 * Create plan for meeting, agendas and materials we might want to collect at meeting 
