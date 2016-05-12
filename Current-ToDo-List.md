@@ -18,8 +18,7 @@
 ## June: Determine Content For Site  
 * Create database for films and additional content
 * If digitization is required, set this up. Make sure all films on their way to labs.
-1. Super 8 Kids (YFF) -> Sent to Lab (Metropolis - NYC) - May 10,2015
-
+Super 8 Kids (YFF) -> Sent to Lab (Metropolis - NYC) - May 10,2015
 * Determine taxonomy and folksonomies strategy
 * Get info to Jeremy about information, type of content will need on a community group page 
 * Develop preliminary design documents.
