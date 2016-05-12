@@ -5,20 +5,23 @@
 
 # Timeline:
 
-* Be ready to apply for NEH grant with draft May 1, 2017
-* Design documents
-* Clearer idea of public audience
-* Better articulate project evaluation and testing
-* [exact product we need by end of grant time—see website]
-* need to get info to Jeremy about information, type of content will need on a community group page
+
+##  May 13 : Initial Emails Sent To Set-up Meetings
+* Email David Weinstein (GH)  - We split our first meeting into 2. Can we meet with some of our people in NYC instead of bringing them to UVA, because Lauren and Taylor are moving to Richmond. We are going to NYC because we need to go to the sites we are going to work with and thus could meet with people here
+* Email participants for NYC, Appalshop, Chicago, and Cville Meeting (LT)
+* Submit Incubator Session for AMIA (See GitHub Wiki Document)
 
 
+ 
+
+ 
 ## June: Determine Content For Site  
 * Create database for films and additional content
-* If digitization is required, set this up.
+* If digitization is required, set this up. Make sure all films on their way to labs.
+1. Super 8 Kids (YFF) -> Sent to Lab (Metropolis - NYC) - May 10,2015
+
 * Determine taxonomy and folksonomies strategy
 * Get info to Jeremy about information, type of content will need on a community group page 
-
 * Develop preliminary design documents.
 
 ##June: Virtual Visit with Len: SET UP!
@@ -37,6 +40,7 @@ Third meeting:
 * Michael Jacobson
 * Luis Vale
 * Goal: Collect any additional materials for display on the site including hard drives with digital films. Ask about related papers and permissions. Ask about type of uses she would like on the site. Ask about reaching out to participants she has reconnected with. Ask about interviewing them for inclusion on the site.
+ 
  
  
 
@@ -117,23 +121,5 @@ for Taylor to work from
 ## June/July 2017: DH2017 Montreal
 
 
-# THINGS 
-
-## Friday, May 13
-* Email David Weinstein (GH)  - We split our first meeting into 2. Can we meet with some of our people in NYC instead of bringing them to UVA, because Lauren and Taylor are moving to Richmond. We are going to NYC because we need to go to the sites we are going to work with and thus could meet with people here
-* Email participants for NYC, Appalshop, Chicago, and Cville Meeting (LT)
-* Submit Incubator Session for AMIA (See GitHub Wiki Document)
-
-
-## June 10
-* All films for digitization for NYC sent to Labs (LT)
-Super 8 Kids (YFF) -> Sent to Lab (Metropolis - NYC)
-
-##July 1
-* Determine structure for database  
-
-## August 1
-* All films for digitization for Chicago sent to Labs (LT).
-Check with Margaret Caples.
-
+ 
 
