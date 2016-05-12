@@ -6,7 +6,7 @@
 # Timeline:
 
 
-##  May 13 : Initial Emails Sent To Set-up Meetings
+##  May 13 : Initial Emails To Set-up Meetings
 * Email David Weinstein (GH)  - We split our first meeting into 2. Can we meet with some of our people in NYC instead of bringing them to UVA, because Lauren and Taylor are moving to Richmond. We are going to NYC because we need to go to the sites we are going to work with and thus could meet with people here
 * Email participants for NYC, Appalshop, Chicago, and Cville Meeting (LT)
 * Submit Incubator Session for AMIA (See GitHub Wiki Document)
