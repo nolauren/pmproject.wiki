@@ -60,21 +60,21 @@ Third meeting:
 * Set up interviews if necessary. (Make sure we coordinate with the Appalshop Oral History project.)
 
 
-##October
-*review and incorporate feedback, ideas, materials from Sept. Kentucky visit, prepare materials as indicated below for core team meeting 
+## October
+* review and incorporate feedback, ideas, materials from Sept. Kentucky visit, prepare materials as indicated below for core team meeting 
 
 
 ## November - SET DATE : Core Team Meeting
 * process 3 site visits and revisit ideas from May meeting at Yale and revise thinking about users, site architecture, generous interfaces, etc in response to information and materials gathered
 *  Confirm: 
-1.  All materials identified and either digitized or on track to be
-2. Text summaries
-3. Wireframes: incorporate feedback from meetings and other work and finalize those 
+All materials identified and either digitized or on track to be
+Text summaries
+Wireframes: incorporate feedback from meetings and other work and finalize those 
 for Taylor to work from
-4. revise, complete work on concrete strategy for dissemination and publicity
-5. schedule of conference presentations
-6. other ways to circulate info
-7. Check in with the sites 
+revise, complete work on concrete strategy for dissemination and publicity
+schedule of conference presentations
+other ways to circulate info
+Check in with the sites 
  
 
 ## Nov 9-12: AMIA (Check on application)
