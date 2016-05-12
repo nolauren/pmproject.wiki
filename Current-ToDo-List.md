@@ -13,24 +13,65 @@
 * need to get info to Jeremy about information, type of content will need on a community group page
 
 
-
+## June: Determine Content For Site  
+* Create database for films and additional content
+* If digitization is required, set this up.
+* Determine taxonomy and folksonomies strategy
+* Develop preliminary design documents.
 
 ## July 18-23:  NYC Meeting  (LT Email, best if on 22 and 23)
 * Mona Jimenez: moving image archive NYU
 * Dan Striebel: orphan film archives
 * Ben Vershbow: head of NYPL labs
+* Goal: Feedback on structuring metadata and type of metadata of interest to archivists and scholars. Discuss issues concerning orphan films. Discuss possible types of participation on the site.
 Second meeting: hour outside NYC
 * Deedee Halleck-Otisville stuff
+* Goal: Collect any additional materials for display on the site including hard drives with digital films. Ask about related papers and permissions. Ask about type of uses she would like on the site. Ask about reaching out to participants she has reconnected with. Ask about interviewing them for inclusion on the site.
 Third meeting:
 * Roger Larsen
 * Michael Jacobson
 * Luis Vale
+* Goal: Collect any additional materials for display on the site including hard drives with digital films. Ask about related papers and permissions. Ask about type of uses she would like on the site. Ask about reaching out to participants she has reconnected with. Ask about interviewing them for inclusion on the site.
+ 
+ 
 
-Content production in second 2 meetings? Interview these people for inclusion on site?
 
 ## August 3-5: CFWC in Chicago (LT and TA schedule)
+* Meeting with Margaret. 
+* Check about funding. Need NEH funds?
+
+## August Meeting - SET DATE
+* Core Team meeting at UVa
+* review and incorporate feedback, ideas, materials from July meeting
+
+ 
+
 
 ## Sept 15-17, 22-24: Appalshop (LT schedule)
+* Make sure all digitization projects needed for this phase are completed, in process (UVA funds will pay for this.)
+* Set up interviews if necessary. (Make sure we coordinate with the Appalshop Oral History project.)
+
+
+##October
+*review and incorporate feedback, ideas, materials from Sept. Kentucky visit, prepare materials as indicated below for core team meeting 
+
+
+## November - SET DATE - Core Team Meeting
+* process 3 site visits and revisit ideas from May meeting at Yale and revise thinking about users, site architecture, generous interfaces, etc in response to information and materials gathered
+*  Confirm: 
+* * All materials identified and either digitized or on track to be
+	Text summaries
+	Wireframes: incorporate feedback from meetings and other work and finalize those 
+for Taylor to work from
+
+at meeting: revise, complete work on concrete strategy for dissemination and publicity
+	schedule of conference presentations
+	other ways to circulate info
+
+As part of this meeting: [we have not talked about this but I think it is a good idea]
+viritual site visit with Len Kammerling and Alaska materials
+with core team at UVA/ UR with Len over skpe and do what we did with other site visits remotely?
+
 
 ## Nov 9-12: AMIA (Check on application)
 * Incubator Session. Open session of 60 minutes, consisting of two presentations of ten minutes each that describe project, research, or collaboration initiatives in their developing or formative stages, and including at least forty minutes for audience feedback and discussion.
