@@ -28,6 +28,7 @@ Super 8 Kids (YFF) -> Sent to Lab (Metropolis - NYC) - May 10,2015
 
 ## July 18-23:  NYC Meeting  (LT Email, best if on 22 and 23)
 * Mona Jimenez: moving image archive NYU
+* Elena Rossi-Snook: 7/18 + 7/19
 * Dan Striebel: orphan film archives
 * Ben Vershbow: head of NYPL labs
 * Goal: Feedback on structuring metadata and type of metadata of interest to archivists and scholars. Discuss issues concerning orphan films. Discuss possible types of participation on the site.
