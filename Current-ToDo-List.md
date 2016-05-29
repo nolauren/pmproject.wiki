@@ -27,7 +27,7 @@ Super 8 Kids (YFF) -> Sent to Lab (Metropolis - NYC) - May 10,2015
 * virtual site visit with Len Kammerling and Alaska materials
 
 ## July 18-23:  NYC Meeting  (LT Email, best if on 22 and 23)
-* Mona Jimenez: moving image archive NYU
+* Mona Jimenez: moving image archive NYU - Free everyday!
 * Elena Rossi-Snook: 7/18 + 7/19
 * Dan Striebel: orphan film archives
 * Ben Vershbow: head of NYPL labs
