@@ -17,6 +17,12 @@ We met Mona for a dinner-meeting in Brooklyn.
 
 She posed the following suggestions:
 * Provide basic info about the collection 
+ * outline the collection status so others can find out .. make sure to document this info and surface it/ make it visible / might consider interesting visualizations to show how many collections/ archives are (un)processed, etc
+ * use terminology such as processed or unprocessed 
+ * to what degree is it processed?
+ * if processed, how far? box level? folder level? collection level?
+
+
 * Item level info:
  * from which collection
  * format
@@ -30,8 +36,9 @@ She posed the following suggestions:
  * ETV - Community video, SUNY-Binghamton, Emergence Video Processing book, more focused on art/ early software tools
  * Mediaburn - Chicago
  * Ithaca Video Collective
+ * Yupik material in Bethel - TV Channel/ indigenous media group
 * Read Caroline Ruben's thesis (LT asked Caroline on 9/11)
-* 
+
 
 
 
