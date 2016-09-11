@@ -5,6 +5,7 @@
  * Interviews
 * Core Team meeting at UVa (Sept 13-14)
  * review and incorporate feedback, ideas, materials from July meeting
+* Grab social media names/tags (instagram, twitter, facebook, pintrest, tumblr); maybe better website?  
  
 
 
