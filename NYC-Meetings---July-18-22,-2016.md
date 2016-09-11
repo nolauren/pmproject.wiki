@@ -29,7 +29,8 @@ We met with DeeDee at her home on the upper west side. Her friend (we need the n
 
 * Otisville: DeeDee is trying to find participants. She has had success finding the women involved in Middletown Girls Club.  Talked about the level of creativity that can happen in reform schools when there is encouragement. They can be incredibly expressive. Talked about being less punitive and more about rehabilitation.
 
-*Talked about influence of documentary/anthro. She mentions influence of Sol Worth and John Adair on her work.  While many of come to critique Worth and Adair, at the time, their work was very exciting and to have good intentions. She also mentioned Peter Adair's work [Holy Ghost People](https://www.youtube.com/watch?v=QZIa4kutkIM). Also talk about Faye Ginsberg, George Stoney, Appalshop women filmmakers, South Caroline Film Commission (and the work of Stan Hurston?), Harlan County, Miners for Democracy/ Michael Abramhson/Magnum/ Florence Peese. 
+* Talked about influence of documentary/anthro. She mentions influence of Sol Worth and John Adair on her work.  While many of come to critique Worth and Adair, at the time, their work was very exciting and to have good intentions. She also mentioned Peter Adair's work [Holy Ghost People](https://www.youtube.com/watch?v=QZIa4kutkIM). Also talk about Faye Ginsberg, George Stoney, Appalshop women filmmakers, South Caroline Film Commission (and the work of Stan Hurston?), Harlan County, Miners for Democracy/ Michael Abramhson/Magnum/ Florence Peese. 
+
 --------
 
 # Meeting with Rodger Larson and Michael Jacobson
