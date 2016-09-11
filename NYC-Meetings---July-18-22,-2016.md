@@ -13,6 +13,37 @@ Below are notes for meetings with:
 
 # Meeting with Mona Jimenez
 
+We met Mona for a dinner-meeting in Brooklyn. 
+
+She posed the following suggestions:
+* Provide basic info about the collection 
+* Item level info:
+ * from which collection
+ * format
+ * date range
+ * description
+* participatory piece for building/ adding to the database/collection
+* work with her to target certain groups/ community archiving communities - she suggested several orgs:
+ * Portable Channel - Rochester, NY -  Visual Studies Workshop
+ * DCTV (NYC)
+ * late 70s/early 80s tv - Paper Tiger, cableTV, pubic access. Talked about the relationship between media arts centers and public access.  Eco system of public access, media centers, education centers. Media arts centers were suppose to help provide public access/ to democratize video. Rise of education TV at universities. NY State (NYSCA) among the first to fund video. 
+ * ETV - Community video, SUNY-Binghamton, Emergence Video Processing book, more focused on art/ early software tools
+ * Mediaburn - Chicago
+ * Ithaca Video Collective
+* Read Caroline Ruben's thesis (LT asked Caroline on 9/11)
+* 
+
+
+
+She posed the following questions:
+* Where do I go to see/get the item/ collection?
+* Where are the items/ collection held?
+* Are people going to be able to participate in adding collections/ materials/ metadata? Help us identify PM?
+
+
+
+
+
 --------
 
 # Meeting with DeeDee Halleck
