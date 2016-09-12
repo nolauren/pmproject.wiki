@@ -89,6 +89,7 @@ We met with DeeDee at her home on the upper west side. Her friend (we need the n
  * Winston Toros - Horror films/ playful (contact)
  * Scott Morris - claymation (contact)
  * J.T. - Korean - (contact) - According to RL, she was "shy and intimated by technology" and also "very brave". But still, "intimidated by the camera... but authority... by being director". Film takes place in Chinatown where a black boy meets a chinese/korean girl. The guy who plays the cop in the film originally was the wrong race according to RL. Tells JT she needs to get a big, blond white guy. He gets Jim, a teacher for the young kids doing 8mm, to play the role. RL says he always played the white racist. The change made the film work.
+ * RL - about YFF and filmmaking- "you can really use your mind at this" ... "developmental experience" ... kids are "not imitating movies they like". RL says he wouldn't show masterpieces. Don't need masters. Discover for themselves. Says The End reminds him of 400 Blows (but the students didn't see that). "Never seen these masterpieces." Saying there is a lot of originality in these films. 
 
 * Henry Street
  * Andy Lamey - Jack Smith. LT can't remember if this was a film or another person. - (Email)
@@ -96,12 +97,22 @@ We met with DeeDee at her home on the upper west side. Her friend (we need the n
  * Bruce Speigel - Ran Henry Street
  * Different kids, different films. 
  * MJ from Queens and part of Henry Street. He found out about YFF/ Film Club through a poster he saw in Jamaica and started attending the summer program. The NY Board of Education ran the summer program - "make movies by teenagers and for teenagers".  He already has an interest in film. He already owned an 8mm camera. Tried to go to YFF but already had too many males. (RL says it was because he was oversubscribed.)  So, MJ went to Henry Street.  The workshop at YFF was primarily Puerto Rican. Not about getting into the film business. Many died from drugs and alcohol.  RL says he saw the settlement as primarily for poor kids. RL disagrees and says they wanted different interactions, so tried to recruit more broadly.  MJ says he was an outsider and many of the outsiders to the workshops (aka not from the neighborhood) kept to themselves and rarely befriended the local kids. MJ says he was a bit of an exception because he was looking for friends. 
+ * Young Braves - by MJ - says it was "drawing him out"
   
+* YFF
+ * Young Filmmakers Distribution Center (YFDC) - run by Alfoso Barrios - NYPL major purchaser in major part thanks to Bill Sloan. The money from these sales help subsidize YFF. BFI and NFBC ( National Film Board of Canada) interested in YFDC/ YFF. NFBC brought RL up to talk about Community Film Workshops for a week. Isreal was interested too and bought films. 
+ * Community Action Newsreel
+ * MetroMedia TV - political - shows on Ch5 WNEW ?
+ * girls - portapaks (1972) - 15 of the, separated from the boys - Video Rivington
+ * equipment bank
+ * Siela Paige, Susan Zeig and Ariel Dougherty - involved with YFF and go on to create WMM (Women Make Movies)
+ * street fairs at Forsyth and Rivington
+ * became over extended - NYSCA helps fund building that becomes YFF - equipment bank, community resource, TV studio (only $15/ hour to rent with an engineer) - consolidated into this building in 1972 at 4 Rivington. Have MERC - Media Equipment Resource Center - in there.  
+ * RL says this is about "making"  (about workshops/ hardware/ studio access/ etc) as oppose to John Culkin and his focus on "understanding"
 
 
 
-
-
+Video interviews with MJ and RL. MJ, who kindly helped us film and use his equipment, has the footage and will share with us. 
 
 
 
