@@ -81,15 +81,16 @@ We met with DeeDee at her home on the upper west side. Her friend (we need the n
  * among first using the term "non-print". His daughter was at Film Club. 
  * Donnell - all moving images. Sloan was major force behind this. Great real estate - across from MOMA.  Sold it for money according to RL. Renting/selling/ prints from Young Filmmakers Distribution Center (YFDC) to Donnell.  Maureen Nestas (sic) was also at NYPL. She worked with NEA to get a grant for film preservation/ restoration. It was a seed grant. Carnegie Foundation came in later with $150,000. The YFDC collection was a Fort Lee and YFF stopped paying around 1996/1997. Nestas helped save the collection. Grabbed a UHaul and grabbed all the film. Included outtakes and unfinished work. 
 
-* Films/ Students (Talking about films RL remembered/ really liked)(LT: My spelling could be really off)
+* Films/ Students (Talking about films RL remembered/ really liked; LT: My spelling for names could be really off.)
+ * Your Driving Me Crazy- DIGITAL COPY. Mike Jacobson says he has this digitized. The maker passed away. Mike knows his sister. - "about going into the mind of an adolscent" "make me feel like when I was a kid" (think this is Mike's words). "Remarkably talented but emotionally immature." 
+ * Film Club - MJ says he has a DIGITAL COPY.
  * Judy Katz - Trio at 19 - middle class/ 92nd Y
  * George Toro - Putting on a Show - most expensive, biggest budget 
- * Your Driving Me Crazy ( Mike Jacobson says he has this digitized. The maker passed away. Mike knows his sister.) - "about going into the mind of an adolscent" "make me feel like when I was a kid" (think this is Mike's words). "Remarkably talented but emotionally immature." 
  * Winston Toros - Horror films/ playful (contact)
  * Scott Morris - claymation (contact)
- * J.T. - Korean - (contact) - According to RL, she was "shy and intimated by techology" and also "very brave". But still, "intimidated by the camera... but authority... by being director". Film takes place in Chinatown where a black boy meets a chinese/korean girl. The guy who plays the cop in the film originally was the wrong race according to RL. Tells JT she needs to get a big, blond white guy. He gets Jim, a teacher for the young kids doing 8mm, to play the role. RL says he always played the white racist. The change made the film work.
+ * J.T. - Korean - (contact) - According to RL, she was "shy and intimated by technology" and also "very brave". But still, "intimidated by the camera... but authority... by being director". Film takes place in Chinatown where a black boy meets a chinese/korean girl. The guy who plays the cop in the film originally was the wrong race according to RL. Tells JT she needs to get a big, blond white guy. He gets Jim, a teacher for the young kids doing 8mm, to play the role. RL says he always played the white racist. The change made the film work.
 
-Henry Street
+* Henry Street
  * Andy Lamey - Jack Smith. LT can't remember if this was a film or another person. - (Email)
  * Alex Roshuk-  (Email)
  * Bruce Speigel - Ran Henry Street
