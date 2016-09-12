@@ -7,6 +7,10 @@ Design
 
 * [Possible PM Features List](https://github.com/nolauren/pmproject/wiki/PM-Features)
 
+Rights
+
+* [Rights Clearance](https://github.com/nolauren/pmproject/wiki/Rights-Clearance)
+
 Notes from our team meetings:
 
 * [Meeting 1 Notes](https://github.com/nolauren/pmproject/wiki/Meeting-1:-2016.05.09)
