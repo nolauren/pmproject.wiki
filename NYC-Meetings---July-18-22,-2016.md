@@ -9,6 +9,155 @@ Below are notes for meetings with:
 
 # Meeting with Elena Rossi-Snook
 
+Meeting with Elena
+
+* Community space for the filmmakers ….. having a virtual meet and greet would be really welcomed, everyone knows and stays in contact with one other filmmaker (programming around this)… angle of participation around this… forum space/ comment sections/  conversational space.. more back and forth among users
+
+* access vs digitization…  we do provide access not digitization
+why is the library involved with orphan films?  we actually know the filmmakers. 
+phrase “film operating outside of a current legal agreement”
+orphaned films is understood as outside of a studio, b/c studios exercise their copyright
+we operate under their legal agreement
+
+* YFF -> 
+ *Aspirations -> ask Perry before, legally there is no copyright
+
+orphan - minimizes agency of the people who made it
+deposited at the academy, not donate … so have to be contacted for copyright
+
+- portal for connecting people to the material beyond it just being this file you just click on
+- responsibility as film librarians -> create context, part of library theory … history of the document itself and context
+- this isn’t YouTube, a channel with videos with no context 
+- serious resistance to the context in which they made… isn’t it cute these Puerto Ricans doing drugs/ mandatory reading before you program this film…  why it was made and why it was facilitated
+
+
+Event
+ - screen films
+- Bruno Walter Auditorium (shoot an email about a program … projectionist ~$1000/ reception -> )
+- spring 2017 ->  reception … ask David about who funds this kind of programming -> NYSCA
+- back of the program, offering a way to get data -> 
+
+- a way to collect insights/ data about each film/ repository for this stuff/ when people show up and are like.. i know this person/ this place… people remember/ interpersonal/ way to capture this data and participate…. participate in an oral history and put it on the site …  storycorp of sort/ manned station for getting back in touch with you about oral history/ identify people when watching 
+- data collection for this sight…. conduit/ portal to directly being able to interact with people who made the films… about the community makers as much as the films itself
+- about access and content.. 
+- wanting to bear witness for a lot of these 
+- other folks remember their relationships 
+
+- Andrew Lamy -> super OCD, elements in Elena’s office
+
+Digitizing films
+- academic use ->  $400 access fee for one time
+- agreement for how it is going to be user/ exactly what is going to be created
+- ok from filmmaker (or) statement of liability (will take full responsibility)/ credit to NYPL
+
+Jessica Gordon Borroughts  @ Hamilton -> Jaime Barrios 
+- some stuff at filmmaker co-op
+- storing elements with YFDC
+- University of Chile
+
+Email Alfonso Barrios ->  YFDC 
+- NYSCA reports on this 
+
+Rodger Larson  - in 1976 
+- bankrupt …. how was it they were bankrupt and pull through?
+- i want this collection to be an archival collection and accessible … and wants access 
+- The films are at Fort Lee and MovieLab….  
+- Alfonso sent out Andrew Lamy to inventory YFF elements and some at Movie Lab and some at Fort Lee
+
+
+On the site:
+- international film foundation.org  - Sam Brian  -> http://www.internationalfilmfoundation.org/
+- Julian Brian  minor celebrity in 40s/50s  with photography/ internationalist… 1939 late American photographer in Warsaw on photographer/ moving images … Sam Brian is sitting on all this incredible material/ trying to get it to material (turned into doc called Siege, won academy award)…. single unit of leftist thinking NYC filmmakers..  Murrow had a program called This I Believe… audio essays and Juilan was on this show.  
+- started with Eastman classroom films
+- good neighbor policies films… 
+- section with a filmography/ background info/ bibliographic info/  getting the film list 
+- Andrew Lamy’s inventory will really help… cross reference with catalogues … paper
+- spreadsheet has a start
+- list of names… meet the Young Filmmakers
+- audio… click into their oral history 
+- how do you create … flow chart… design competition/ visualizations …. overlapping and multiple interfaces…   cross referencing…  
+- use website to create your own list/ manipulate data (d3)… across geographies, ways narratives are similar and different across place/ by age/ gender/ race
+- highlight against vision of “pure” vision of the other…
+-crowdsourcing … do you recognize this scene? particular narrative? trope?
+
+
+
+Ethnographic other
+- as if some pure “other” we are seeing
+- 12th and Oxford / Park Called Forsyth
+
+Los Sures
+http://www.uniondocs.org/living-los-sures/ 
+- took pieces and allow filmmakers to take pieces and re-edit it
+- crowdsourcing differnet aspects of it
+- Christopher Allen - runs Union Docs and started this process
+- turned into multifaceted, online education project
+
+
+Old model for archive 
+- intake, catalogue
+- meeting academics, apply for grants, surface online and then digitize and give them
+
+
+outside/ inside  -> find scenes inside/ outside
+Young Braves -> shot in front of NYPL … Edith Hedge Mythology book
+
+metadata
+- summary of film, summary to colleague
+- cataloguing librarian -> moving away from MARC ->
+- Tara Kelley - at Rutgers ->  talk to her about cataloguing/ moving image archivist at Schomburg for awhile..
+- Arlene You  - at NYPL -> metadata -> at theatre division  
+- Pratt/ Rutgers -> library programs… cataloguing
+- cataloguing in a present or historical voice … cataloguing as if in era it was made… summary of the films. ..  (also have summaries from the catalogue in YFDC, original catalogue entry) … Rodger has them write their own descriptions/ 
+
+
+- Seeing -> YFDC -> full front nudity in a foundation covered with blood.. dancing.. orgy…  Shamus xxxxx, some other guy … think screen names as well … circulated to a theatre
+- dancing around fountains as a common trope (golden age musicals - visual drama)
+- action on the rooftops 
+
+interpersonal communities
+- Jack Smith (Warhol friend).. pops up in a young filmmakers 
+- Bowery Dawn ( jack also made a film called Jack Smith… but also name of YFDC film)
+- network analysis  is amazing 
+ - back on the form… what other young filmmakers did you know? work with? get them to chart their own relationships
+
+West Beth - one of Rodger’s classroom -> one of the them teaching animation, just doing a summer animation workshop… Peter  Wallach (Eli Wallach)
+
+- allowing kids to express themselves… have to be unafraid of what they come up with…  fearlessness about the final product… before Reagan era comes down on it… people are doing it are interested in the free expression and people who want to shut it down haven’t come down on it yet 
+… deep believe in community outreach through films made by the community
+….  market for films that have no commercial buyers
+… part technological… more portable, trickles down to communities…  
+… both the technology and culture/ politics of the 1960s
+
+
+Willard Van Dkye across the street from Donnel.. calls and says he wants to help with YFF
+Bill Sloan - quietly but adamantly for civil rights, into direct cinema and youth and civil rights, writing in 1963… that’s when Rodger goes to teach, Sloan goes to write civil rights essay,  also year of Birmingham (TV)
+
+“if we don’t show these films, they won’t be shown at all” - NYPL
+
+- email Elena for article on Bill Sloan/ Civil Rights Act … history of the integration film… films are a particular value./ still part of the collection … Jack Willis .. language of care (coming from 1930s, care is standing in for solidarity/ old left to the new left/  language of the popular front… rebranding…
+- Leo Seltzer and crew -> working educational film… go into education after being torn apart in the 1930s.. libraries are the stage/ … 
+- libraries are one of the few that preserve ideas of lefty “public” …rebrand as “pure democracy” 
+
+
+Meeting is about constituting the community… why the “workshop” … and not just individual/ personal filmmaking…. not just “renting”/ “borrowing” and coming back 
+
+Email Elena:
+- or article on Bill Sloan/ Civil Rights Act
+-  Bruno Walter Auditorium 
+- Alfonso Barrios  info
+-  Article from Bill Sloan on integration films 
+- check on Walter Auditorium for spring event and money from NYSCA 
+- Alfonso Barrios contact
+- send list of films for digitization 
+- Paper Agreements  -> September
+
+
+
+
+
+
+
 --------
 
 # Meeting with Mona Jimenez
