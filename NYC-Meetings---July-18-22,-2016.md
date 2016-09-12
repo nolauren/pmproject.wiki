@@ -72,3 +72,27 @@ We met with DeeDee at her home on the upper west side. Her friend (we need the n
 --------
 
 # Meeting with Rodger Larson and Michael Jacobson
+
+* PBS - Young Filmmakers (5 kids/ 5 countries)
+
+* Bill Sloan
+ * first dealing with non-print material library at Pratt
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
