@@ -75,8 +75,29 @@ We met with DeeDee at her home on the upper west side. Her friend (we need the n
 
 * PBS - Young Filmmakers (5 kids/ 5 countries)
 
-* Bill Sloan
- * first dealing with non-print material library at Pratt
+* Sloan
+ * Bill Sloan (later NYPL) first dealing with non-print material library at Pratt
+ * RL at Pratt. Class of 56
+ * among first using the term "non-print". His daughter was at Film Club. 
+ * Donnell - all moving images. Sloan was major force behind this. Great real estate - across from MOMA.  Sold it for money according to RL. Renting/selling/ prints from Young Filmmakers Distribution Center (YFDC) to Donnell.  Maureen Nestas (sic) was also at NYPL. She worked with NEA to get a grant for film preservation/ restoration. It was a seed grant. Carnegie Foundation came in later with $150,000. The YFDC collection was a Fort Lee and YFF stopped paying around 1996/1997. Nestas helped save the collection. Grabbed a UHaul and grabbed all the film. Included outtakes and unfinished work. 
+
+* Films/ Students (Talking about films RL remembered/ really liked)(LT: My spelling could be really off)
+ * Judy Katz - Trio at 19 - middle class/ 92nd Y
+ * George Toro - Putting on a Show - most expensive, biggest budget 
+ * Your Driving Me Crazy ( Mike Jacobson says he has this digitized. The maker passed away. Mike knows his sister.) - "about going into the mind of an adolscent" "make me feel like when I was a kid" (think this is Mike's words). "Remarkably talented but emotionally immature." 
+ * Winston Toros - Horror films/ playful (contact)
+ * Scott Morris - claymation (contact)
+ * J.T. - Korean - (contact) - According to RL, she was "shy and intimated by techology" and also "very brave". But still, "intimidated by the camera... but authority... by being director". Film takes place in Chinatown where a black boy meets a chinese/korean girl. The guy who plays the cop in the film originally was the wrong race according to RL. Tells JT she needs to get a big, blond white guy. He gets Jim, a teacher for the young kids doing 8mm, to play the role. RL says he always played the white racist. The change made the film work.
+
+Henry Street
+ * Andy Lamey - Jack Smith. LT can't remember if this was a film or another person. - (Email)
+ * Alex Roshuk-  (Email)
+ * Bruce Speigel - Ran Henry Street
+ * Different kids, different films. 
+ * MJ from Queens and part of Henry Street. He found out about YFF/ Film Club through a poster he saw in Jamaica and started attending the summer program. The NY Board of Education ran the summer program - "make movies by teenagers and for teenagers".  He already has an interest in film. He already owned an 8mm camera. Tried to go to YFF but already had too many males. (RL says it was because he was oversubscribed.)  So, MJ went to Henry Street.  The workshop at YFF was primarily Puerto Rican. Not about getting into the film business. Many died from drugs and alcohol.  RL says he saw the settlement as primarily for poor kids. RL disagrees and says they wanted different interactions, so tried to recruit more broadly.  MJ says he was an outsider and many of the outsiders to the workshops (aka not from the neighborhood) kept to themselves and rarely befriended the local kids. MJ says he was a bit of an exception because he was looking for friends. 
+  
+
+
 
 
 
