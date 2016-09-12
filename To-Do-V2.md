@@ -5,13 +5,14 @@
  * Interviews
 * Core Team meeting at UVa (Sept 13-14)
  * review and incorporate feedback, ideas, materials from July meeting
-* Grab social media names/tags (instagram, twitter, facebook, pintrest, tumblr); maybe better website?  
- 
+* Grab social media names/tags (instagram, twitter, facebook, pintrest, tumblr); maybe better website? 
+* Send audio from RL/MJ/DD interviews for transcription 
+* Find 12th and Oxford 
 
 
 
 ## October
-* Create database for films and additional content
+* Create database for films and additional content (Do we want rights/permission status info in here?)
 * Digitization: Make sure all digitization projects needed for this phase are completed, in process (UVA funds will pay for this.)
 * Determine taxonomy and folksonomies strategy (LT has been speaking with Megan Kudzia at MSU. Followed up with her again on 9/6 for more info.)
 * Look into Otisville showing/ event  
