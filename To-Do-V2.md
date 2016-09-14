@@ -50,9 +50,8 @@
 
 
 
-## March 22-26, 2017 SCMS: try meet with in Chicago (LT - Check if MEP/ Tepperman want to do a panel/workshop)
-* Charles Tepperman
-* Media Ecology Project people: panel together?
+## March 22-26, 2017 SCMS: try meet with in Chicago 
+* Charles Tepperman and Media Ecology Project... meet with.
 
 ## April - SET DATE: Core Team Meeting
 * Charlottesville or Richmond team meeting
