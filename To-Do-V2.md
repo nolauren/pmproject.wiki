@@ -1,7 +1,7 @@
 
 ## Sept: 
-* Create database for films and additional content (Do we want rights/permission status info in here?)
- * Find Alaska list of materials from earlier grant
+* Create database for films and additional content (LT) (Do we want rights/permission status info in here?)
+ * Find Alaska list of materials from earlier grant 
  * pull list from Elena of films going for digitization
 * Set Up Appalshop Meeting (Grace)
  * Digitization 
