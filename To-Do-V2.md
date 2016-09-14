@@ -37,6 +37,7 @@
    Confirm hotel rooms, travel plans, local arrangements etc
 * January 9 OAH Proposal Due [CFP](http://www.oah.org/meetings-events/meetings-events/call-for-proposals/)  
  * Form -  Pedagogy - Books - Digital/ PH -> different form/kinds of knowledge production (then turn into a piece)
+* Semi-annual NEH Report Due (1/30/2017)
 
 ## February 1
 * Create plan for meeting, agendas and materials we might want to collect at meeting 
@@ -70,7 +71,9 @@
 
 ## June/July 2017: DH2017 Montreal
 
-
+## September 2017
+* Final Performance Report for NEH (9/30)
+* Final Financial Report (9/30)
 ------
 
 #Already Completed:
