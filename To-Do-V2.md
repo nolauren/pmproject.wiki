@@ -36,6 +36,7 @@
    Book room for meeting
    Confirm hotel rooms, travel plans, local arrangements etc
 * January 9 OAH Proposal Due [CFP](http://www.oah.org/meetings-events/meetings-events/call-for-proposals/)  
+ * Form -  Pedagogy - Books - Digital/ PH -> different form/kinds of knowledge production (then turn into a piece)
 
 ## February 1
 * Create plan for meeting, agendas and materials we might want to collect at meeting 
