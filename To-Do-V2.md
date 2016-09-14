@@ -1,5 +1,6 @@
 
 ## Sept: 
+* Create database for films and additional content (Do we want rights/permission status info in here?)
 * Set Up Appalshop Meeting (Grace)
  * Digitization 
  * Interviews
@@ -12,7 +13,6 @@
 
 
 ## October
-* Create database for films and additional content (Do we want rights/permission status info in here?)
 * Digitization: Make sure all digitization projects needed for this phase are completed, in process (UVA funds will pay for this.)
 * Determine taxonomy and folksonomies strategy (LT has been speaking with Megan Kudzia at MSU. Followed up with her again on 9/6 for more info.)
 * Look into Otisville showing/ event  
