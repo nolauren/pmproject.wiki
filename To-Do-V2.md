@@ -1,6 +1,8 @@
 
 ## Sept: 
 * Create database for films and additional content (Do we want rights/permission status info in here?)
+ * Find Alaska list of materials from earlier grant
+ * pull list from Elena of films going for digitization
 * Set Up Appalshop Meeting (Grace)
  * Digitization 
  * Interviews
@@ -9,7 +11,6 @@
 * Grab social media names/tags (instagram, twitter, facebook, pintrest, tumblr); maybe better website? 
 * Send audio from RL/MJ/DD interviews for transcription 
 * Find 12th and Oxford 
-
 
 
 ## October
