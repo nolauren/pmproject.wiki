@@ -152,6 +152,9 @@ Email Elena:
 - send list of films for digitization 
 - Paper Agreements  -> September
 
+Grace Notes:
+- the films are evidence of preexisting communities... some document the workshops, some document the neighborhood... they are evidence of a social network (one friend is making the film, another is in it)... they are an embodiment of the social network/ community... in that they even get made... they are about of a network and exist because a network made them
+
 
 
 
