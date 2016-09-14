@@ -19,7 +19,8 @@
 * Look into Otisville showing/ event  
 * Go through notes and populate the [Features List](https://github.com/nolauren/pmproject/wiki/PM-Features)
 
-## November - SET DATE : Core Team Meeting
+## November 
+* Core Team Meeting - Set A Time
 * Process 3 site visits and revisit ideas from May meeting at Yale and revise thinking about users, site architecture, generous interfaces, etc in response to information and materials gathered
 *  Confirm: 
  * All materials identified and either digitized or on track to be
