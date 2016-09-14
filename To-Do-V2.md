@@ -11,7 +11,7 @@
 * Grab social media names/tags (instagram, twitter, facebook, pintrest, tumblr); maybe better website? 
 * Send audio from RL/MJ/DD interviews for transcription 
 * Find 12th and Oxford 
-
+* Check in with Humanities Advisors
 
 ## October
 * Digitization: Make sure all digitization projects needed for this phase are completed, in process (UVA funds will pay for this.)
