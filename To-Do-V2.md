@@ -17,7 +17,7 @@
 * Digitization: Make sure all digitization projects needed for this phase are completed, in process (UVA funds will pay for this.)
 * Determine taxonomy and folksonomies strategy (LT has been speaking with Megan Kudzia at MSU. Followed up with her again on 9/6 for more info.)
 * Look into Otisville showing/ event  
-* Go through notes and populate the Features List
+* Go through notes and populate the [Features List](https://github.com/nolauren/pmproject/wiki/PM-Features)
 
 ## November - SET DATE : Core Team Meeting
 * Process 3 site visits and revisit ideas from May meeting at Yale and revise thinking about users, site architecture, generous interfaces, etc in response to information and materials gathered
