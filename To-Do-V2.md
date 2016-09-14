@@ -31,7 +31,7 @@
 * Nov 25, 2016 OAH CFP Open [CFP](http://www.oah.org/meetings-events/meetings-events/call-for-proposals/)  
 
 ##December/ January 
-*Work on design documents, build any prototypes 
+* Work on design documents, build any prototypes 
 * Get ready for big cville meeting  (this will continue into early Feb.)
    Book room for meeting
    Confirm hotel rooms, travel plans, local arrangements etc
