@@ -66,7 +66,12 @@
 	2. Design documents
 	3. Clearer idea of public audience
 	4. Better articulate project evaluation and testing
- 
+* Attendance - Yes
+ * Worthy Martin
+ * Sheila Brennan
+ * Jeri Wieringa
+ * Wesley Hogan
+* Attendance - NO 
 
 
 ## May 1: Final Design Documents and new NEH Grant
