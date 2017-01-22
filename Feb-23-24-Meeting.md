@@ -35,7 +35,7 @@ Unable to attend:
 | 4:00 - 5:30  | Feedback Round 2  |   
 | 6:30  | Dinner |  
 
- ### Friday
+### Friday
 
 | Time        |            |  
 | ------------- |:-------------:|  
