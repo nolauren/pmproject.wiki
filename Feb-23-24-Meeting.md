@@ -15,12 +15,16 @@
 - Wesley Hogan (Hotel, Drive)
 - Jeri Wieringa (Hotel, Fly)
 
-Unable to attend/ No Response:
+Unable to attend:
 - Alexis Rossi (Internet Archive)
-- Tom Davenport (Folkstreams)
+- Tom Davenport (Folkstreams) (No response)
 
 
 ## Agenda
+
+10:00am - 
+
+
 
 
 
