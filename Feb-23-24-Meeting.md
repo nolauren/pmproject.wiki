@@ -11,7 +11,11 @@ Feb 23-24 Meeting
 - Sheila Brennan (Hotel, Drive)
 - Jon Voss (Hotel, Fly)
 - Wesley Hogan (Hotel, Drive)
-- Jeri Wieringa (Hotel, Drive)
+- Jeri Wieringa (Hotel, Fly)
+
+Unable to attend/ No Response:
+- Alexis Rossi (Internet Archive)
+- Tom Davenport (Folkstreams)
 
 
 
