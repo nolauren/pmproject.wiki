@@ -26,12 +26,12 @@
  
 
 ## Attendance
-- Grace
-- Taylor
-- Jeremy
-- Lauren
+- Grace Hale
+- Taylor Arnold
+- Jeremy Boggs
+- Lauren Tilton
 - Worthy Martin
-- Sara from IATH
+- Sarah Wells 
 - Nate Ayers
 - Steve Villereal 
 - Sheila Brennan  
