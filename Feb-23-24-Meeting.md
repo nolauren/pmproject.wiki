@@ -1,5 +1,7 @@
-Feb 23-24 Meeting
+# Feb 23-24 Meeting
 
+
+## Attendance
 - Grace
 - Taylor
 - Jeremy
@@ -17,6 +19,8 @@ Unable to attend/ No Response:
 - Alexis Rossi (Internet Archive)
 - Tom Davenport (Folkstreams)
 
+
+## Agenda
 
 
 
