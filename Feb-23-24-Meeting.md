@@ -24,18 +24,18 @@
  
 
 ## Attendance
-- Grace Hale
-- Taylor Arnold
-- Jeremy Boggs
-- Lauren Tilton
-- Worthy Martin
-- Sarah Wells 
-- Nate Ayers
-- Steve Villereal 
-- Sheila Brennan  
-- Jon Voss  
-- Wesley Hogan  
-- Jeri Wieringa 
+- Grace Hale (University of Virginia)
+- Lauren Tilton (University of Richmond)
+- Taylor Arnold (University of Richmond)
+- Jeremy Boggs (University of Virginia Scholar's Lab)
+- Worthy Martin (University of Virginia IATH)
+- Sarah Wells (University of Virginia IATH)
+- Nate Ayers (University of Richmond Digital Scholarship Lab)
+- Steve Villereal (University of Virginia Libraries)
+- Sheila Brennan (Center for History and New Media, George Mason University)
+- Wesley Hogan  (Duke University)
+- Jeri Wieringa (George Mason University)
+- Mark Williams (Dartmouth)
  
 
 
