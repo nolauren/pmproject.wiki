@@ -20,7 +20,7 @@
 
 | Time        |            |  
 | ------------- |:-------------:|  
-| 9:00 - 11:00     | Breakfast and Feedback Round 3 |  
+| 9:00 - 11:00     | Light Breakfast and Feedback Round 3 |  
 | 11:00 - Noon    | Next Steps|   
 | Noon | Lunch - Rev Soup |     
  
