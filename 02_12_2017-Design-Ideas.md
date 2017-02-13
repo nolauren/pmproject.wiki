@@ -1,4 +1,3 @@
-CFWC  Commercial - https://drive.google.com/file/d/0B6zkbDdW8bzIb0JhSkRLajd1MXc/view?usp=sharing
 
 ------
 * Modules Landing Page*
@@ -19,7 +18,7 @@ Down the road: We could put a map where people can then click based on geography
 
 When a user lands on a module page, they should see the options for exploring that site. We thought it would be cool for the materials to be represented through their analogue equivalent. For example, when a user lands on the Chicago page, they see:
 
-- An Image:  This would a picture(s) of people making media. It would be header on the page. 
+- An Image:  This would a picture(s) of people making media. It would be the header on the page. 
 
 Below would be text contextualizing the site. It would be aligned to the left and go down the left side of the page like a column. To the right of this column of text, would be the following: 
 
@@ -35,7 +34,7 @@ Below would be text contextualizing the site. It would be aligned to the left an
 When a user clicks on a film thumbnail, they land on a viewing page. 
 Two viewing experiences would be available:
  1. Allows the user to annotate the film. This is the video interface from Rochester.
- 2. Viewing interface. Streaming viewer with no participatory component.
+ 2. Just a basic streaming viewer with no participatory component.
 
 Below the viewer would be two columns. The left column will have text about the film. The right column will be metadata. 
 
@@ -46,16 +45,21 @@ Faceted search based on:
 
 - theme (To be determined but for example food, ritual, coming of age, media making, craft, politics, work, traditions)
 - module (ex. Appalshop, CFWC Chicago)
-- type of material (film, documents, photos)
+- type of ( ex. material (film, documents, photos)
 
-The thought is that it would have a left column with the search options. Then the right column (which would be about 3/4 the page) would be images of the item.  So, it would be a grid that is say 5 across and as many rows as necessary.  If the user selects "Appalshop", "Chicago" and "Tradition" they get all the related materials. We thought it would be cool to keep the idea of using the analogue version to represent the material. So, in this example, the following might show up in our grid:
+The thought is that it would have a left column with the search options that be toggled on and off. Then the right column (which would be about 3/4 the page) would be images of the item.  So, it would be a grid that is say 5 across and as many rows as necessary.  If the user selects "Appalshop", "Chicago" and "Tradition" they get all the related materials. We thought it would be cool to keep the idea of using the analogue version to represent the material. So, in this example, the following might show up in our grid:
 
 -  a frame of film with the image of the related Appalshop film (x3)
 -  a frame of film with the image of the related Chicago film (x4)
 -  an image of a document with the related Chicago document (x10)
 -  an image of a document with the related Appalshop document (x10)
 
- 
+ ------
+
+Materials for Chicago:
+
+CFWC  Commercial - https://drive.google.com/file/d/0B6zkbDdW8bzIb0JhSkRLajd1MXc/view?usp=sharing
+
  
 
  
