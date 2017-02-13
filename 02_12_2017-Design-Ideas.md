@@ -60,10 +60,10 @@ Materials for Chicago:
 
 CFWC  Commercial - https://drive.google.com/file/d/0B6zkbDdW8bzIb0JhSkRLajd1MXc/view?usp=sharing
 
- 
+CFWC Films - https://drive.google.com/drive/u/0/folders/0B6zkbDdW8bzIN0tfMnRXV0J4S2M
+(Everything in this folder is for Chicago except the one that says Am_Ind_Promo.)
 
- 
-
+CFWC Photos and Docs - https://drive.google.com/open?id=0B6zkbDdW8bzITnNma252c0h6Nmc 
 
 
 ----
