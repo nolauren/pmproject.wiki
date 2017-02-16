@@ -8,7 +8,7 @@
 
 | Time        |            |  
 | ------------- |:-------------:|  
-| 10:00 - 11:00     |  Overview of Project to Date  |  
+| 10:00 - 11:00     |  Introduction and Overview of Project to Date  |  
 | 11:00 - Noon    | Design Documents Presentation     |   
 | Noon - 1:30 | Lunch - Take It Away! |     
 | 1:30 - 3:30 | Feedback Round 1 |   
@@ -22,7 +22,7 @@
 | ------------- |:-------------:|  
 | 9:00 - 11:00     | Light Breakfast and Feedback Round 3 |  
 | 11:00 - Noon    | Next Steps|   
-| Noon | Lunch - Rev Soup |     
+| Noon | Lunch - Revolutionary Soup |     
  
 
 ## Attendance
