@@ -16,6 +16,8 @@
 | 4:00 - 5:30  | Feedback Round 2  |   
 | 7:00  | Dinner - Orzo|  
 
+
+
 ### Friday
 
 | Time        |            |  
@@ -40,5 +42,19 @@
 - Mark Williams (Dartmouth)
  
 
- 
+## Materials
+
+[Grant Narrative]()
+
+CFWC-Chicago | [3pm Until](https://drive.google.com/file/d/0B6zkbDdW8bzIVFR3NXhBM2dITUE/view) 
+
+CFWC-Chicago |  [Workshop Commercial](https://drive.google.com/file/d/0B6zkbDdW8bzIb0JhSkRLajd1MXc/view) 
+
+Alaska Center for Documentary | [At The Time of Whaling](https://www.dropbox.com/sh/1o3z2y4i12jc6z6/AABdIvFru02kbbSgVTQO1VELa?dl=0&preview=01+AT+THE+TIME+OF+WHALING.mp4)
+
+Appalshop | [Coal Miner Frank Jackson](https://www.appalshop.org/media/coal-miner-frank-jackson/)
+
+Appalshop | [Nimrod Workman](https://www.appalshop.org/media/nimrod-workman-to-fit-my-own-category/)
+
+Young Filmmakers Foundation | [Potheads: Let's Get Nice](https://archive.org/details/PotHeadsLetGetNice)
 
