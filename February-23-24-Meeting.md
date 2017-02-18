@@ -14,7 +14,7 @@
 | 1:30 - 3:30 | Feedback Round 1 |   
 | 3:30 - 4:00 |Break - Starbucks|   
 | 4:00 - 5:30  | Feedback Round 2  |   
-| 7:00  | Dinner |  
+| 7:00  | Dinner - Orzo|  
 
 ### Friday
 
