@@ -34,20 +34,11 @@
 - Sarah Wells (University of Virginia IATH)
 - Nate Ayers (University of Richmond Digital Scholarship Lab)
 - Steve Villereal (University of Virginia Libraries)
-- Sheila Brennan (Center for History and New Media, George Mason University)
+- Sheila Brennan (George Mason University)
 - Wesley Hogan  (Duke University)
 - Jeri Wieringa (George Mason University)
 - Mark Williams (Dartmouth)
  
 
-
-
-In email for everyone:
-- Schedule
-- Hotel Info
-- Friday Lunch: http://revolutionarysoup.com/menus/corner/
-
-
-
-
+ 
 
