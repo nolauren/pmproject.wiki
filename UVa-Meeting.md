@@ -46,7 +46,6 @@ Yale Meeting/  NYC Meeting:
 ----
 
 
-
 ### Learning
 
 - Context of 1960s and early 1970s
@@ -92,8 +91,6 @@ Yale Meeting/  NYC Meeting:
 
 ------
 
-
-
 ### Recommending / Browse
 
 -   As users move through the site, we want to connect them across modules by topics, kind of materials, and time. 
@@ -116,8 +113,6 @@ Yale Meeting/  NYC Meeting:
 
 
 ------
-
-
 
 ### Finding / Research 
 
@@ -144,13 +139,6 @@ Yale Meeting/  NYC Meeting:
 -  Questions
    -  Other audiences we haven't though of? 
    -  Is there a way to make this appeal to a "general" public?
-
-
-  ​
-----
-
-  ​
-
 
 
 
