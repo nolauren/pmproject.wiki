@@ -69,7 +69,7 @@ Yale Meeting/  NYC Meeting:
 
 - Questions:
 
-  - Are there  particular histor(ies) we should make sure we are engaging with? (Coming as Historian/ American Studies)
+  - Are there  particular histor(ies) we should make sure we are engaging with? (Ex. Historian/ American Studies)
   - Lineages and framings of media making we need to make sure we address? signal? 
 
   ​
