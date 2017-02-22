@@ -41,7 +41,9 @@ Yale Meeting/  NYC Meeting:
   ​
 
 
+---
 
+[Prototype](https://participatorymedia.github.io/prototype/)
 ​
 ----
 
@@ -78,13 +80,13 @@ Yale Meeting/  NYC Meeting:
   - Film Viewing and Annotation
     - Question about the kind of annotation. 
       - scene, color, feature tagging, tags (to highlight themes/ subjects)
-    - MediaThread offers a certain kind of funtionality.
+    - MediaThread offers a certain kind of functionality.
     - URochester Annotate Tool : Screen Shots
     - Include film captioning/ transcripts. 
   -  Sharing content through open data/ download films
   - Other forms of participation?
     - Comments/ story telling captured through the site?
-    - Allowing knoweldge communities to engage in some other specific ways?
+    - Allowing knowledge communities to engage in some other specific ways?
 
   ​  ​
 
@@ -102,7 +104,7 @@ Yale Meeting/  NYC Meeting:
 
     -   Types of browse/ search you'd like to see?
 
-    -   What kind of metadata shoudl be attached to each piece of material?
+    -   What kind of metadata should be attached to each piece of material?
 
         - Particular metadata schemas?
         - Taxonomy?  
@@ -151,6 +153,8 @@ Yale Meeting/  NYC Meeting:
 - What haven't we addressed? Other issues?
 - What sort of issues might we anticipate?
 
+
+
 ----
 
 
@@ -159,7 +163,7 @@ Yale Meeting/  NYC Meeting:
 
 
 
-- funding opportuntiies?
+- funding opportunities?
 
 - NEH Grant?
 
