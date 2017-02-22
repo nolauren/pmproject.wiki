@@ -42,12 +42,7 @@ Yale Meeting/  NYC Meeting:
 
 
 
-​	
-
-
-
-
-
+​
 ----
 
 
@@ -74,7 +69,7 @@ Yale Meeting/  NYC Meeting:
 
   ​
 
-  -----
+-----
 
   ### Participating
 
@@ -152,8 +147,7 @@ Yale Meeting/  NYC Meeting:
 
 
   ​
-
-  ----
+----
 
   ​
 
