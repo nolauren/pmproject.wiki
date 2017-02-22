@@ -92,24 +92,7 @@ Yale Meeting/  NYC Meeting:
     - Comments/ story telling captured through the site?
     - Allowing knoweldge communities to engage in some other specific ways?
 
-  ​
-
-  ----
-
-  ​
-
-### Audience
-
--  the filmmakers and members of the organizations from that period 
--  desires from some for this to be a "community space" for them
--  community members today in these same places
--  scholars (media/history/ etc) / researchers 
--  film enthusiast community -  orphan community/ archivists / 
--  K-12, college education/ courses 
--  Questions
-   -  Other audiences we haven't though of? 
-   -  Is there a way to make this appeal to a "general" public?
-
+  ​  ​
 
 
 ------
@@ -152,8 +135,21 @@ Yale Meeting/  NYC Meeting:
 - Collection Information - scale/provenance/ breadth of collection/ process status (ex. unprocessed, partially, fully?)
 
   ​
-
+------
   ​
+
+### Audience
+
+-  the filmmakers and members of the organizations from that period 
+-  desires from some for this to be a "community space" for them
+-  community members today in these same places
+-  scholars (media/history/ etc) / researchers 
+-  film enthusiast community -  orphan community/ archivists / 
+-  K-12, college education/ courses 
+-  Questions
+   -  Other audiences we haven't though of? 
+   -  Is there a way to make this appeal to a "general" public?
+
 
   ​
 
