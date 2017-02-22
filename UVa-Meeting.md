@@ -8,9 +8,7 @@
 
 ####Overview of Meetings
 
-Yale Meeting: Organizing meeting in New Haven. 
-
-NYC Meeting: 
+Yale Meeting/  NYC Meeting: 
 
 - Young Filmmakers Foundation: 
 
@@ -114,8 +112,6 @@ NYC Meeting:
 
 
 
-###  
-
 ------
 
 
@@ -176,7 +172,7 @@ NYC Meeting:
 
 ---
 
-### Secont to Last Session
+### Second to Last Session
 
 - What haven't we addressed? Other issues?
 - What sort of issues might we anticipate?
