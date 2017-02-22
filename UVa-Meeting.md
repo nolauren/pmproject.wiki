@@ -162,15 +162,11 @@ Yale Meeting/  NYC Meeting:
   ​
 
 
-### Methods / About
-
-- page outlining our methods and who is involved in building this
-- ​
 
 
 
 
----
+--- ----- ------- --------- -------- 
 
 ### Second to Last Session
 
