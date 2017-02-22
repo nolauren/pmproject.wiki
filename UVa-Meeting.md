@@ -71,7 +71,7 @@ Yale Meeting/  NYC Meeting:
 
 -----
 
-  ### Participating
+### Participating
 
   1.  Working with the communities to establish their modules.
   2. Participation on the site.
