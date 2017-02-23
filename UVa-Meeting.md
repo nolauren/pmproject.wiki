@@ -69,6 +69,9 @@ Yale Meeting/  NYC Meeting:
 
 [Prototype](https://participatorymedia.github.io/prototype/)
 ​
+[Shared Google Doc](https://docs.google.com/document/d/1XTSJirDfzEBg7V5LBosigiQR1ByX6MrsW_Elog4CG_0/edit?usp=sharing)
+
+
 ----
 
 
