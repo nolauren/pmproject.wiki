@@ -35,7 +35,8 @@ Yale Meeting/  NYC Meeting:
   - Otisville Boys School: Grace and Lauren met with DeeDee Halleck. Filmed an interview for the site. Films have also been sent off for digitization (2 and ~6 already digitized) that she has agreed to feature on PM.  She is trying to find the filmmakers. She is currently claiming the right to post these films in part because funded by public funds. (Question here about films with incarcerated youth.)
 
 - Appalshop
-
+  
+  - explain Appalshop history briefly
   - Grace visited Appalshop this fall.  (Grace discuss this meeting.)
   - Agreeing to clips and some full films. Never before seen outtakes.
   -"The Appalshop Show": tv documentary NET and Appalshop made in 1975 about what Appalshop does, will be able to stream parts of this doc and outtakes (about half the doc is clips from Appalshop films)--does good job of explaining one important model for community media workshops
@@ -50,6 +51,10 @@ Yale Meeting/  NYC Meeting:
   - Just received films and Margaret Caples claims copyright. Agreed to use. 
 
 - Alaska
+   
+  - explain Alaska Native film project briefly
+  - give overview of rich archive of materials available 
+  - explain unique ways films are being used in Native Alaskan communities today
 
 - General take-aways
 
