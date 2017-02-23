@@ -190,14 +190,13 @@ Yale Meeting/  NYC Meeting:
 ### Last Session
 
 
+We will focus on next steps for PM. 
 
-- funding opportunities?
+Question: 
+- Are there particular challenges/ issues we should look into? Be prepared to address?
+- Are there funding opportunities we should pursue?
 
-- NEH Grant?
-
-- Continue to work with us?!
-
-  ​
+ ​
 
 
 
