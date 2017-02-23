@@ -192,7 +192,7 @@ Yale Meeting/  NYC Meeting:
 
 We will focus on next steps for PM. 
 
-Question: 
+Questions: 
 - Are there particular challenges/ issues we should look into? Be prepared to address?
 - Are there funding opportunities we should pursue?
 
