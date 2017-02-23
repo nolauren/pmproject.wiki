@@ -6,6 +6,22 @@
 
 #### What is PM?
 
+Participatory Media interactively engages with and presents participatory community media from the 1960s and 1970s. The project will explore:
+
+-  how to provide access to community-made, rare, and often publicly-funded moving images and their related archives
+-   provide a model for community involvement in digital public humanities work, specifically participatory archival, curatorial, and exhibition work
+-   and employ innovative technologies to enable digital participation on multiple levels. 
+
+Focusing on sites where:
+
+- Working with communities to create media (Len Kammerling, etc)
+- Teaching people to use equipment and make films (workshop)
+- Community members controlling the camera on their terms (resource)
+
+
+
+
+
 #### Overview of Meetings
 
 Yale Meeting/  NYC Meeting: 
@@ -66,7 +82,8 @@ Yale Meeting/  NYC Meeting:
 - Questions:
 
   - Are there  particular histor(ies) we should make sure we are engaging with? (Ex. Historian/ American Studies)
-  - Lineages and framings of media making we need to make sure we address? signal? 
+  - Are there other lineages and framings of media making we need to make sure we address? 
+  - Are there other materials/ site we should consider including?
 
   ​
 
@@ -75,20 +92,28 @@ Yale Meeting/  NYC Meeting:
 ### Participating
 
   1.  Working with the communities to establish their modules.
-  2. Participation on the site.
+  2.  Participation on the site.
 
-  - Film Viewing and Annotation
+-   Film Viewing and Annotation
     - Question about the kind of annotation. 
       - scene, color, feature tagging, tags (to highlight themes/ subjects)
     - MediaThread offers a certain kind of functionality.
     - URochester Annotate Tool : Screen Shots
     - Include film captioning/ transcripts. 
-  -  Sharing content through open data/ download films
-  - Other forms of participation?
-    - Comments/ story telling captured through the site?
-    - Allowing knowledge communities to engage in some other specific ways?
 
-  ​  ​
+-   Sharing content through open data/ download films
+
+-   Question:
+
+    -   Should we include these forms of participation? If so, are ther eways they could be improved?
+
+    -   Are there other forms of participation/ engagement you'd like to see?
+
+    -   Are there forms of non-digital participation we should include?
+
+        ​
+
+    ​  ​
 
 
 ------
@@ -106,10 +131,8 @@ Yale Meeting/  NYC Meeting:
 
     -   What kind of metadata should be attached to each piece of material?
 
-        - Particular metadata schemas?
-        - Taxonomy?  
-        - Folksonomy? 
-        - Linked Data?
+        - Particular metadata schemas? Taxonomies?  Folksonomies? 
+        - Particular fields? 
 
         ​
 
@@ -118,17 +141,22 @@ Yale Meeting/  NYC Meeting:
 
 ### Finding / Research 
 
-- For some modules, the films are from an existing (often unprocessed) archive or collection. 
+- For some modules, the films are from an existing (often unprocessed) archive or collection. One suggestion has been a bibliography of PM materials.  This would be organized around collection Information.   
 
-- Bibliograpy of PM Materials
+  - For example, what is the scale/provenance/ breadth of collection/ process status? 
+
+  - Suggestion includes building a participatory component in which people can add to the database on PM.
 
 - We are not the home repository.
 
-- Collection Information - scale/provenance/ breadth of collection/ process status (ex. unprocessed, partially, fully?)
+- Questions:
 
-  ​
-------
-  ​
+  - What do you think of the idea of a bibliography/ database of PM material where others can contribute?
+
+  - Where applicable, are there particular ways we should facilitate access to the archives where materials are from? 
+
+
+ 
 
 ### Audience
 
@@ -141,6 +169,7 @@ Yale Meeting/  NYC Meeting:
 -  Questions
    -  Other audiences we haven't though of? 
    -  Is there a way to make this appeal to a "general" public?
+   -  Strategies for reaching these publics?
 
 
 
@@ -152,7 +181,6 @@ Yale Meeting/  NYC Meeting:
 
 - What haven't we addressed? Other issues?
 - What sort of issues might we anticipate?
-
 
 
 ----
@@ -170,7 +198,6 @@ Yale Meeting/  NYC Meeting:
 - Continue to work with us?!
 
   ​
-
 
 
 
