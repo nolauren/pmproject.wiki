@@ -30,16 +30,16 @@ Yale Meeting/  NYC Meeting:
 
   - Explain YFF history briefly. 
   - Elena Rossi-Snook at NYPL to discuss rights and digitization.  They hold the YFDC collection. They want us to do due diligence to find the filmmakers to retrieve a release form. We have agreed to digitize ~10 films and are talking with them about applying for a Hidden Collections Grant. Planning a YFF Reunion event at NYPL in the fall. 
-  - Rodger Larson: Met to interview on camera and see what he and Michael Jacoboson (a young filmmaker at Film Club, a part of YFF) would like from the site. They are most interested in digitization and acccess.  This need is shared by Luis Vale, a young filmmaker who Lauren has spoken with.
+  - Rodger Larson: Met to interview on camera and see what he and Michael Jacoboson (a young filmmaker at Film Club, a part of YFF) would like from the site. They are most interested in digitization and access.  This need is shared by Luis Vale, a young filmmaker who Lauren has spoken with.
   - Kids Make Films: Lauren has spoken with Susan Zeig. They have sent films off for digitization that are just finished.  This is a kids workshop with 8mm at YFF.  Zeig would like to contribute to the site and work with Lauren to write the sections on Kids Make Films. 
-  - Otisville Boys School: Grace and Lauren met with DeeDee Halleck. Filmed an interview for the site. Films have also been sent off for digitzation (2 and ~6 already digitized) that she has agreed to feature on PM.  She is trying to find the filmmakers. She is currently claiming the right to post these films in part because funded by public funds. (Question here about films with incarcerated youth.)
+  - Otisville Boys School: Grace and Lauren met with DeeDee Halleck. Filmed an interview for the site. Films have also been sent off for digitization (2 and ~6 already digitized) that she has agreed to feature on PM.  She is trying to find the filmmakers. She is currently claiming the right to post these films in part because funded by public funds. (Question here about films with incarcerated youth.)
 
 - Appalshop
 
   - Explain YFF history briefly. 
   - Grace visited Appalshop this fall.  (Grace discuss this meeting.)
   - Agreeing to clips and some full films. Never before seen outtakes.
-  - Mountain Community TV  (Held by Appalshop but actually a sepreate org. Talk of making this a module.)
+  - Mountain Community TV  (Held by Appalshop but actually a separate org. Talk of making this a module.)
 
 - CFWC - Chicago
 
@@ -105,7 +105,7 @@ Yale Meeting/  NYC Meeting:
 
 -   Question:
 
-    -   Should we include these forms of participation? If so, are ther eways they could be improved?
+    -   Should we include these forms of participation? If so, are there ways they could be improved?
 
     -   Are there other forms of participation/ engagement you'd like to see?
 
@@ -170,8 +170,6 @@ Yale Meeting/  NYC Meeting:
    -  Other audiences we haven't though of? 
    -  Is there a way to make this appeal to a "general" public?
    -  Strategies for reaching these publics?
-
-
 
 
 
