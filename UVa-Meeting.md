@@ -36,9 +36,12 @@ Yale Meeting/  NYC Meeting:
 
 - Appalshop
 
-  - Explain YFF history briefly. 
   - Grace visited Appalshop this fall.  (Grace discuss this meeting.)
   - Agreeing to clips and some full films. Never before seen outtakes.
+  -"The Appalshop Show": tv documentary NET and Appalshop made in 1975 about what Appalshop does, will be able to stream parts of this doc and outtakes (about half the doc is clips from Appalshop films)--does good job of explaining one important model for community media workshops
+  -use of film stills and photographs taken on site as films made
+  -rich document collection--have permission to scan and use to provide context
+  -will interview Appalshop filmmakers in spring for small video clips to add as context
   - Mountain Community TV  (Held by Appalshop but actually a separate org. Talk of making this a module.)
 
 - CFWC - Chicago
@@ -50,11 +53,11 @@ Yale Meeting/  NYC Meeting:
 
 - General take-aways
 
-  - Not just limited to digital. Consider some on-location public programming like event at NYPL.  Working with Appalshop to bring them to UVA, for example. 
+  - Not just limited to digital. Consider some on-location public programming like event at NYPL in fall of 2017. Working with Appalshop to bring them to UVA, for example. 
 
 - Questions?
 
-  ​
+  
 
 
 ---
@@ -67,6 +70,8 @@ Yale Meeting/  NYC Meeting:
 ### Learning
 
 - Context of 1960s and early 1970s
+
+- How PM of this period fits into long history of media an documentary making: between Depression era federal government sponsored work and more recent citizen journalism and activist media-making enabled by smart phones and the internet
 
 - Explaining what we mean by PM
 
@@ -85,7 +90,9 @@ Yale Meeting/  NYC Meeting:
   - Are there other lineages and framings of media making we need to make sure we address? 
   - Are there other materials/ site we should consider including?
 
-  ​
+  - how does understanding the process and practice of participatory media making change how we understand US cultural history? 
+
+  - how do we convey the radical nature and importance of this kind of media making in the past given its ubiquity today?  How do we make it clear that this practice and these materials are a crucial early moment on the road to much of today's web-based media making?
 
 -----
 
@@ -102,6 +109,7 @@ Yale Meeting/  NYC Meeting:
     - Include film captioning/ transcripts. 
 
 -   Sharing content through open data/ download films
+-   enabling people to send small audio or video files about their participation in this kind of media making in the past or their interaction with/use of this older media in the present
 
 -   Question:
 
@@ -111,6 +119,7 @@ Yale Meeting/  NYC Meeting:
 
     -   Are there forms of non-digital participation we should include?
 
+- How do we make participation central to both the content and the form of the site? 
         ​
 
     ​  ​
@@ -134,7 +143,7 @@ Yale Meeting/  NYC Meeting:
         - Particular metadata schemas? Taxonomies?  Folksonomies? 
         - Particular fields? 
 
-        ​
+- Again, how to enable participation and make it central to the site?
 
 
 ------
@@ -155,9 +164,8 @@ Yale Meeting/  NYC Meeting:
 
   - Where applicable, are there particular ways we should facilitate access to the archives where materials are from? 
 
-
+How can we think about and build our site to enable/ support ongoing research and preservation?
  
-
 ### Audience
 
 -  the filmmakers and members of the organizations from that period 
@@ -171,7 +179,7 @@ Yale Meeting/  NYC Meeting:
    -  Is there a way to make this appeal to a "general" public?
    -  Strategies for reaching these publics?
 
-
+How can we, like our media makers in the past, think about how participation makes/ creates publics?
 
  
 ----
