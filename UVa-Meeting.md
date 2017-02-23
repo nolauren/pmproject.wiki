@@ -175,14 +175,7 @@ Yale Meeting/  NYC Meeting:
 
 
 
---- ----- ------- --------- -------- 
-
-### Second to Last Session
-
-- What haven't we addressed? Other issues?
-- What sort of issues might we anticipate?
-
-
+ 
 ----
 
 
@@ -193,7 +186,9 @@ Yale Meeting/  NYC Meeting:
 We will focus on next steps for PM. 
 
 Questions: 
-- Are there particular challenges/ issues we should look into? Be prepared to address?
+
+- What haven't we addressed? Other issues?
+- Issues we should anticipate?
 - Are there funding opportunities we should pursue?
 
  ​
