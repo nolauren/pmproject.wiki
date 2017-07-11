@@ -1,7 +1,7 @@
 Welcome to the Participatory Media Project wiki! 
 
 * [Project Milestones](https://github.com/nolauren/pmproject/wiki/Project-Milestones)
-* [Current To Do List](https://github.com/nolauren/pmproject/wiki/To-Do-V2)
+* [Current To Do List](https://github.com/nolauren/pmproject/wiki/TO-DO-V3)
 
 Design
 
